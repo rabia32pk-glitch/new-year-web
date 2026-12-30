@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Run New Year Wish (Chrome)",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start New Year Wish Server"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Run New Year Wish (Edge)",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start New Year Wish Server"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open index.html Directly (Chrome)",
+            "file": "${workspaceFolder}/index.html"
+        }
+    ]
+}

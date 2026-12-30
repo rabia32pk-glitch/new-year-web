@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027 — Personalized Wish Card</title>
+  <meta name="description" content="Open your personalized Happy New Year 2027 wish card and share your own festive greeting on WhatsApp!" />
+  <meta property="og:title" content="✨ Happy New Year 2027 Wish For You!" />
+  <meta property="og:description" content="Someone special sent you a New Year 2027 wish. Tap to open your celebration card!" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0f29" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="royal">
+  <!-- Scenic Sky, Clouds, Horizon & Theme-Reactive Flowers Backdrop -->
+  <div class="scenic-backdrop" aria-hidden="true">
+    <div class="sky-gradient"></div>
+    <div class="sky-stars"></div>
+
+    <!-- Luminous Horizon & Shimmering Water Band -->
+    <div class="horizon-glow"></div>
+    <div class="water-shimmer"></div>
+
+    <!-- Soft Layered Clouds -->
+    <svg class="clouds-layer" viewBox="0 0 1440 420" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="cloudGradBack" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--cloud-light)" stop-opacity="0.72" />
+          <stop offset="100%" stop-color="var(--cloud-mid)" stop-opacity="0.08" />
+        </linearGradient>
+        <linearGradient id="cloudGradFront" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--cloud-bright)" stop-opacity="0.88" />
+          <stop offset="100%" stop-color="var(--cloud-mid)" stop-opacity="0.14" />
+        </linearGradient>
+      </defs>
+      <!-- Back billowy clouds -->
+      <path fill="url(#cloudGradBack)" d="M0,310 C55,250 130,245 185,275 C235,210 340,215 390,270 C445,235 520,255 560,295 L560,420 L0,420 Z" />
+      <path fill="url(#cloudGradBack)" d="M880,290 C935,235 1030,230 1090,275 C1145,205 1265,200 1320,260 C1370,240 1415,255 1440,285 L1440,420 L880,420 Z" />
+      <!-- Front glowing clouds -->
+      <path fill="url(#cloudGradFront)" d="M0,350 C70,285 170,290 225,330 C280,275 375,285 420,340 C475,320 530,340 570,375 L570,420 L0,420 Z" />
+      <path fill="url(#cloudGradFront)" d="M870,360 C925,310 1020,305 1075,345 C1130,270 1255,265 1310,320 C1365,295 1415,310 1440,340 L1440,420 L870,420 Z" />
+    </svg>
+
+    <!-- Reusable 5-Petal Glowing Blossom Symbol -->
+    <svg class="svg-defs" width="0" height="0" focusable="false">
+      <defs>
+        <radialGradient id="petalGrad" cx="50%" cy="35%" r="68%">
+          <stop offset="0%" stop-color="var(--flower-light)" />
+          <stop offset="58%" stop-color="var(--flower-mid)" />
+          <stop offset="100%" stop-color="var(--flower-deep)" />
+        </radialGradient>
+        <radialGradient id="flowerCoreGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffffff" />
+          <stop offset="55%" stop-color="var(--flower-core)" />
+          <stop offset="100%" stop-color="var(--flower-deep)" />
+        </radialGradient>
+        <g id="blossom5">
+          <ellipse cx="0" cy="-16" rx="8.5" ry="14" fill="url(#petalGrad)" />
+          <ellipse cx="0" cy="-16" rx="8.5" ry="14" fill="url(#petalGrad)" transform="rotate(72)" />
+          <ellipse cx="0" cy="-16" rx="8.5" ry="14" fill="url(#petalGrad)" transform="rotate(144)" />
+          <ellipse cx="0" cy="-16" rx="8.5" ry="14" fill="url(#petalGrad)" transform="rotate(216)" />
+          <ellipse cx="0" cy="-16" rx="8.5" ry="14" fill="url(#petalGrad)" transform="rotate(288)" />
+          <circle cx="0" cy="0" r="6" fill="url(#flowerCoreGrad)" />
+          <circle cx="-2" cy="-2" r="1.3" fill="#ffffff" opacity="0.85" />
+          <circle cx="2.5" cy="-1.2" r="1.1" fill="#ffffff" opacity="0.8" />
+          <circle cx="0" cy="2.6" r="1.2" fill="#ffffff" opacity="0.8" />
+        </g>
+      </defs>
+    </svg>
+
+    <!-- Top-Left Flowing Blossom Branch -->
+    <svg class="flower-branch flower-branch-tl" viewBox="0 0 360 280">
+      <path class="branch-stem" d="M-12,18 C65,44 132,76 225,58 C265,50 305,36 340,18" />
+      <path class="branch-stem" d="M55,44 C95,95 130,145 195,180" />
+      <path class="branch-stem" d="M125,64 C160,104 205,112 248,108" />
+      <path class="branch-stem" d="M18,52 C42,102 48,150 36,205" />
+      <!-- Buds & Leaves -->
+      <ellipse class="branch-leaf" cx="152" cy="48" rx="14" ry="6" transform="rotate(-24 152 48)" />
+      <ellipse class="branch-leaf" cx="242" cy="70" rx="12" ry="5" transform="rotate(22 242 70)" />
+      <ellipse class="branch-leaf" cx="84" cy="112" rx="13" ry="5.5" transform="rotate(42 84 112)" />
+      <!-- Blossoms -->
+      <use href="#blossom5" transform="translate(52, 46) scale(1.18)" />
+      <use href="#blossom5" transform="translate(116, 62) scale(0.95)" />
+      <use href="#blossom5" transform="translate(186, 56) scale(1.08)" />
+      <use href="#blossom5" transform="translate(262, 42) scale(0.78)" />
+      <use href="#blossom5" transform="translate(46, 118) scale(0.92)" />
+      <use href="#blossom5" transform="translate(112, 134) scale(0.84)" />
+      <use href="#blossom5" transform="translate(174, 168) scale(0.68)" />
+      <use href="#blossom5" transform="translate(232, 108) scale(0.74)" />
+      <use href="#blossom5" transform="translate(36, 192) scale(0.64)" />
+    </svg>
+
+    <!-- Top-Right Balanced Blossom Accent -->
+    <svg class="flower-branch flower-branch-tr" viewBox="0 0 280 220">
+      <path class="branch-stem" d="M292,18 C220,44 165,70 95,54 C58,45 30,28 12,14" />
+      <path class="branch-stem" d="M220,45 C186,92 152,130 105,154" />
+      <ellipse class="branch-leaf" cx="176" cy="52" rx="13" ry="5.5" transform="rotate(24 176 52)" />
+      <use href="#blossom5" transform="translate(230, 44) scale(1.08)" />
+      <use href="#blossom5" transform="translate(166, 60) scale(0.86)" />
+      <use href="#blossom5" transform="translate(106, 52) scale(0.7)" />
+      <use href="#blossom5" transform="translate(188, 104) scale(0.8)" />
+      <use href="#blossom5" transform="translate(124, 142) scale(0.62)" />
+    </svg>
+
+    <!-- Bottom-Left Flower Cluster -->
+    <svg class="flower-cluster flower-cluster-bl" viewBox="0 0 260 200">
+      <path class="branch-stem" d="M-10,192 C40,152 80,115 120,92" />
+      <path class="branch-stem" d="M35,196 C88,168 145,152 200,148" />
+      <ellipse class="branch-leaf" cx="72" cy="120" rx="15" ry="6.5" transform="rotate(-38 72 120)" />
+      <ellipse class="branch-leaf" cx="145" cy="158" rx="14" ry="6" transform="rotate(14 145 158)" />
+      <use href="#blossom5" transform="translate(46, 152) scale(1.16)" />
+      <use href="#blossom5" transform="translate(98, 118) scale(0.92)" />
+      <use href="#blossom5" transform="translate(110, 168) scale(0.98)" />
+      <use href="#blossom5" transform="translate(168, 162) scale(0.76)" />
+      <use href="#blossom5" transform="translate(28, 104) scale(0.72)" />
+    </svg>
+
+    <!-- Bottom-Right Flower Cluster -->
+    <svg class="flower-cluster flower-cluster-br" viewBox="0 0 260 200">
+      <path class="branch-stem" d="M270,192 C220,152 180,115 140,92" />
+      <path class="branch-stem" d="M225,196 C172,168 115,152 60,148" />
+      <ellipse class="branch-leaf" cx="188" cy="120" rx="15" ry="6.5" transform="rotate(38 188 120)" />
+      <ellipse class="branch-leaf" cx="115" cy="158" rx="14" ry="6" transform="rotate(-14 115 158)" />
+      <use href="#blossom5" transform="translate(214, 152) scale(1.16)" />
+      <use href="#blossom5" transform="translate(162, 118) scale(0.92)" />
+      <use href="#blossom5" transform="translate(150, 168) scale(0.98)" />
+      <use href="#blossom5" transform="translate(92, 162) scale(0.76)" />
+      <use href="#blossom5" transform="translate(232, 104) scale(0.72)" />
+    </svg>
+
+    <!-- Gently Drifting Petals -->
+    <div class="petal-field">
+      <span class="petal p1"></span>
+      <span class="petal p2"></span>
+      <span class="petal p3"></span>
+      <span class="petal p4"></span>
+      <span class="petal p5"></span>
+      <span class="petal p6"></span>
+      <span class="petal p7"></span>
+      <span class="petal p8"></span>
+      <span class="petal p9"></span>
+      <span class="petal p10"></span>
+    </div>
+  </div>
+
+  <!-- Full-screen Fireworks & Sparkle Canvas -->
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <!-- Top Utility Bar -->
+  <header class="top-bar">
+    <div class="brand-pill">
+      <span class="spark-dot" aria-hidden="true"></span>
+      <span>New Year 2027</span>
+    </div>
+
+    <div class="top-controls">
+      <div class="theme-switcher" role="group" aria-label="Color theme">
+        <button type="button" class="theme-btn active" data-theme-pick="royal" title="Royal Midnight & Gold" aria-label="Royal Midnight and Gold theme"></button>
+        <button type="button" class="theme-btn" data-theme-pick="rose" title="Velvet Rose & Champagne" aria-label="Velvet Rose and Champagne theme"></button>
+        <button type="button" class="theme-btn" data-theme-pick="aurora" title="Emerald Aurora" aria-label="Emerald Aurora theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Surprise Gift Reveal Gate (Shown when opening a shared link with ?n= or ?from=) -->
+    <section class="surprise-card" id="surpriseOverlay" aria-labelledby="surpriseTitle" hidden>
+      <div class="card-shimmer" aria-hidden="true"></div>
+      <div class="gift-halo" aria-hidden="true">
+        <div class="gift-orb">🎁</div>
+      </div>
+      <p class="surprise-kicker">New Year 2027 Surprise</p>
+      <h1 id="surpriseTitle" class="surprise-title">
+        <span id="surpriseSenderName" class="surprise-sender">Someone Special</span>
+        sent you a special wish!
+      </h1>
+      <p class="surprise-sub">Tap below to unwrap your personalized New Year 2027 card.</p>
+      <button type="button" id="openSurpriseBtn" class="btn btn-gold btn-surprise">
+        Open Your Surprise ✨
+      </button>
+    </section>
+
+    <!-- Main Personalized Wish Card -->
+    <section class="wish-card" id="wishCard" aria-labelledby="wishHeadline">
+      <div class="card-shimmer" aria-hidden="true"></div>
+
+      <!-- Sender Ribbon (Shown dynamically when ?n= or ?from= exists, or creator welcome otherwise) -->
+      <div class="sender-badge" id="senderBadge">
+        <span class="badge-icon" aria-hidden="true">✨</span>
+        <span id="senderBadgeText">Create &amp; Share Your Personalized Wish</span>
+      </div>
+
+      <!-- Personalized Sender Name Highlight -->
+      <div class="from-block" id="fromBlock" hidden>
+        <p class="from-label">A Special New Year Wish From</p>
+        <h2 class="sender-name" id="senderNameDisplay">Friend</h2>
+        <div class="divider-ornament" aria-hidden="true">
+          <span></span><i>✦</i><span></span>
+        </div>
+      </div>
+
+      <!-- Hero Year & Greeting -->
+      <div class="hero-year-wrap">
+        <span class="wish-style-pill" id="wishStyleTag">💖 Heartfelt Wish</span>
+        <p class="eyebrow-text" id="wishEyebrow">Wishing You Joy, Love &amp; Peace</p>
+        <h1 id="wishHeadline" class="wish-headline">
+          Happy New Year
+          <span class="year-glow">2027</span>
+        </h1>
+      </div>
+
+      <!-- Wish Message Body -->
+      <blockquote class="wish-message" id="wishMessageText">
+        May 2027 bring endless smiles to your heart, peace to your home, success to every step you take, and moments worth remembering forever.
+      </blockquote>
+
+      <!-- Animated 2026 -> 2027 Year Transition -->
+      <div class="year-transition-stage" aria-label="2026 to 2027 transition">
+        <span class="year-step year-2026">2026</span>
+        <span class="year-step year-2027">2027</span>
+      </div>
+    </section>
+
+    <!-- Share & Personalize Section (For the viewer to enter THEIR name and send onward) -->
+    <section class="share-card" id="shareCard" aria-labelledby="shareHeading">
+      <div class="share-header">
+        <h2 id="shareHeading" class="share-title">Send This Wish With Your Name</h2>
+        <p class="share-subtitle" id="shareSubtitle">
+          Pick a wish style (or write your own message), enter <strong>your name</strong>, and share! Your friend will see only your name &amp; surprise.
+        </p>
+      </div>
+
+      <!-- Wish Style Selector -->
+      <div class="wish-presets" role="group" aria-label="Choose a wish style">
+        <button type="button" class="preset-chip active" data-style="heartfelt">💖 Heartfelt</button>
+        <button type="button" class="preset-chip" data-style="friends">🎉 Friends &amp; Fun</button>
+        <button type="button" class="preset-chip" data-style="family">🏡 Family Blessing</button>
+        <button type="button" class="preset-chip" data-style="success">🚀 Success &amp; Dreams</button>
+      </div>
+
+      <!-- Editable Wish Message Box synced with style buttons -->
+      <div class="selected-wish-preview" id="selectedWishPreview">
+        <div class="preview-msg-head">
+          <span class="selected-wish-tag" id="selectedWishTag">Heartfelt Wish</span>
+          <span class="edit-hint">Click a style above or edit message</span>
+        </div>
+        <textarea
+          id="customMessageInput"
+          class="custom-message-input"
+          rows="3"
+          maxlength="260"
+          aria-label="Your New Year wish message"
+          placeholder="Write your personalized New Year 2027 wish..."
+        ></textarea>
+      </div>
+
+      <!-- Enter Your Name Form -->
+      <form id="shareForm" class="name-form" novalidate>
+        <label for="yourNameInput" class="input-label">Enter Your Name</label>
+        <div class="input-row">
+          <input
+            type="text"
+            id="yourNameInput"
+            name="yourName"
+            maxlength="40"
+            autocomplete="name"
+            placeholder="Enter your name (e.g. Ayesha)"
+            aria-describedby="nameFeedback"
+          />
+          <button type="submit" id="generateBtn" class="btn btn-gold">
+            Create Link ✨
+          </button>
+        </div>
+        <p id="nameFeedback" class="feedback-msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- Action Buttons for Sharing -->
+      <div class="share-actions">
+        <button type="button" id="whatsappShareBtn" class="btn btn-whatsapp">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12.03 2a9.97 9.97 0 0 0-8.64 14.95L2 22l5.2-1.36A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.51.08-1.17.11-1.88-.12-.43-.14-.99-.32-1.71-.63-3-1.3-4.96-4.34-5.11-4.54-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37h.58c.19 0 .44-.07.69.52.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.58.35.07.12.07.72-.18 1.42z"/>
+          </svg>
+          Share on WhatsApp
+        </button>
+
+        <button type="button" id="copyLinkBtn" class="btn btn-glass">
+          📋 Copy Wish Link
+        </button>
+
+        <button type="button" id="nativeShareBtn" class="btn btn-glass" hidden>
+          📤 More Share Options
+        </button>
+      </div>
+
+      <!-- Generated Link Preview Box (Shown once user enters their name) -->
+      <div class="link-preview-box" id="linkPreviewBox" hidden>
+        <div class="preview-top">
+          <span class="preview-badge">Ready to Share</span>
+          <a href="#" id="previewLinkAnchor" class="preview-open-link">Open &amp; Test Your Link ↗</a>
+        </div>
+        <p class="preview-caption" id="previewCaption"></p>
+        <code class="preview-url" id="previewUrlText"></code>
+      </div>
+    </section>
+
+    <!-- QR Genio Diamond Promo Card -->
+    <section class="qr-promo-card" id="qrPromoCard" aria-labelledby="qrPromoTitle">
+      <div class="card-shimmer" aria-hidden="true"></div>
+
+      <h2 id="qrPromoTitle" class="qr-promo-title">
+        Turn Your Wish Into a <span class="accent-highlight">Diamond QR</span>
+      </h2>
+      <p class="qr-promo-sub">
+        Ready to surprise them? Hide your wish link inside a glowing diamond-shaped QR code &mdash; one quick scan opens your celebration card right on their screen.
+      </p>
+
+      <!-- Theme-Reactive Blinking Diamond QR Emblem (45-deg Rhombus like QR Genio) -->
+      <div class="diamond-stage" aria-hidden="true">
+        <span class="spark-star s1">✦</span>
+        <span class="spark-star s2">✦</span>
+        <span class="spark-star s3">✦</span>
+        <svg class="diamond-svg" viewBox="0 0 200 200" width="176" height="176" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="diamondClip">
+              <polygon points="100,14 186,100 100,186 14,100" />
+            </clipPath>
+          </defs>
+
+          <!-- Outer 45-degree Diamond Silhouette -->
+          <polygon
+            class="diamond-outer"
+            points="100,12 188,100 100,188 12,100"
+            stroke-width="6"
+            stroke-linejoin="round"
+          />
+
+          <!-- Subtle Diamond QR Modules & Finder Patterns clipped inside diamond -->
+          <g class="diamond-qr-pattern" clip-path="url(#diamondClip)">
+            <!-- Top corner QR pixels -->
+            <rect x="92" y="24" width="7" height="7" rx="1.2" />
+            <rect x="103" y="24" width="7" height="7" rx="1.2" />
+            <rect x="82" y="34" width="7" height="7" rx="1.2" />
+            <rect x="95" y="35" width="8" height="8" rx="1.2" />
+            <rect x="110" y="34" width="7" height="7" rx="1.2" />
+            <rect x="72" y="45" width="7" height="7" rx="1.2" />
+            <rect x="87" y="46" width="7" height="7" rx="1.2" />
+            <rect x="103" y="46" width="7" height="7" rx="1.2" />
+            <rect x="119" y="45" width="7" height="7" rx="1.2" />
+
+            <!-- Left corner QR pixels -->
+            <rect x="26" y="92" width="7" height="7" rx="1.2" />
+            <rect x="26" y="103" width="7" height="7" rx="1.2" />
+            <rect x="37" y="82" width="7" height="7" rx="1.2" />
+            <rect x="37" y="96" width="7" height="7" rx="1.2" />
+            <rect x="37" y="110" width="7" height="7" rx="1.2" />
+            <rect x="48" y="72" width="7" height="7" rx="1.2" />
+            <rect x="48" y="92" width="7" height="7" rx="1.2" />
+            <rect x="48" y="120" width="7" height="7" rx="1.2" />
+
+            <!-- Right corner QR pixels -->
+            <rect x="167" y="92" width="7" height="7" rx="1.2" />
+            <rect x="167" y="103" width="7" height="7" rx="1.2" />
+            <rect x="156" y="82" width="7" height="7" rx="1.2" />
+            <rect x="156" y="96" width="7" height="7" rx="1.2" />
+            <rect x="156" y="110" width="7" height="7" rx="1.2" />
+            <rect x="145" y="72" width="7" height="7" rx="1.2" />
+            <rect x="145" y="94" width="7" height="7" rx="1.2" />
+            <rect x="145" y="120" width="7" height="7" rx="1.2" />
+
+            <!-- Bottom corner QR pixels -->
+            <rect x="72" y="147" width="7" height="7" rx="1.2" />
+            <rect x="88" y="147" width="7" height="7" rx="1.2" />
+            <rect x="104" y="147" width="7" height="7" rx="1.2" />
+            <rect x="120" y="147" width="7" height="7" rx="1.2" />
+            <rect x="83" y="158" width="7" height="7" rx="1.2" />
+            <rect x="96" y="158" width="8" height="8" rx="1.2" />
+            <rect x="110" y="158" width="7" height="7" rx="1.2" />
+            <rect x="92" y="169" width="7" height="7" rx="1.2" />
+            <rect x="103" y="169" width="7" height="7" rx="1.2" />
+
+            <!-- 3 QR Finder Squares -->
+            <!-- Top-Left Finder -->
+            <rect class="qr-finder-box" x="60" y="60" width="22" height="22" rx="3" stroke-width="3.2" fill="none" />
+            <rect x="66" y="66" width="10" height="10" rx="1.5" />
+            <!-- Top-Right Finder -->
+            <rect class="qr-finder-box" x="118" y="60" width="22" height="22" rx="3" stroke-width="3.2" fill="none" />
+            <rect x="124" y="66" width="10" height="10" rx="1.5" />
+            <!-- Bottom-Left Finder -->
+            <rect class="qr-finder-box" x="60" y="118" width="22" height="22" rx="3" stroke-width="3.2" fill="none" />
+            <rect x="66" y="124" width="10" height="10" rx="1.5" />
+
+            <!-- Inner scattered QR dots -->
+            <rect x="92" y="62" width="7" height="7" rx="1.2" />
+            <rect x="103" y="68" width="7" height="7" rx="1.2" />
+            <rect x="62" y="92" width="7" height="7" rx="1.2" />
+            <rect x="64" y="104" width="7" height="7" rx="1.2" />
+            <rect x="131" y="92" width="7" height="7" rx="1.2" />
+            <rect x="129" y="104" width="7" height="7" rx="1.2" />
+            <rect x="92" y="131" width="7" height="7" rx="1.2" />
+            <rect x="104" y="129" width="7" height="7" rx="1.2" />
+            <rect x="118" y="118" width="9" height="9" rx="1.5" />
+            <rect x="131" y="124" width="8" height="8" rx="1.2" />
+            <rect x="122" y="133" width="8" height="8" rx="1.2" />
+          </g>
+
+          <!-- Clean soft center halo behind blinking diamond -->
+          <polygon
+            class="diamond-center-halo"
+            points="100,76 124,100 100,124 76,100"
+          />
+
+          <!-- Inner Blinking Diamond -->
+          <polygon
+            class="diamond-inner-blink"
+            points="100,82 118,100 100,118 82,100"
+          />
+        </svg>
+      </div>
+
+      <!-- Feature Checkpoints -->
+      <ul class="qr-feature-list">
+        <li>
+          <span class="check-mark" aria-hidden="true">✓</span>
+          <span>Ideal for New Year 2027 WhatsApp statuses, digital greeting cards, and party invites</span>
+        </li>
+        <li>
+          <span class="check-mark" aria-hidden="true">✓</span>
+          <span>Drop in your personal wish link and customize colors and patterns to match your style</span>
+        </li>
+        <li>
+          <span class="check-mark" aria-hidden="true">✓</span>
+          <span>Craft scannable custom QR designs in Diamond, Star, Circle, and Heart frames</span>
+        </li>
+      </ul>
+
+      <!-- Play Store Reference Box -->
+      <a
+        class="qr-store-box"
+        href="https://play.google.com/store/search?q=QR%20Genio%20Innovexa%20Technologies&c=apps"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="qr-mini-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <circle cx="17.5" cy="17.5" r="2.5" />
+          </svg>
+        </div>
+        <div class="qr-store-text">
+          <strong class="qr-store-title">QR Genio &mdash; Available on Google Play</strong>
+          <span class="qr-store-sub">Search &ldquo;QR Genio&rdquo; by Innovexa Technologies on the Play Store</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Made for <span class="footer-company">New Year Wishes</span></p>
+    <p class="footer-tags">
+      Happy New Year 2027 wishes &middot; New Year wishes &middot; New Year status 2027 &middot; Custom QR code design
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

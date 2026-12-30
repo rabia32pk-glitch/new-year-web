@@ -1,0 +1,9 @@
+{
+  "name": "new-year-wish-2027",
+  "version": "1.0.0",
+  "description": "Personalized Happy New Year 2027 wish card website with WhatsApp sharing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
